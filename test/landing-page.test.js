@@ -4,8 +4,17 @@ const fs = require("node:fs");
 const path = require("node:path");
 
 const rootDir = path.resolve(__dirname, "..");
-const html = fs.readFileSync(path.join(rootDir, "index.html"), "utf8");
-const css = fs.readFileSync(path.join(rootDir, "styles.css"), "utf8");
+
+function readRequiredFile(fileName) {
+  try {
+    return fs.readFileSync(path.join(rootDir, fileName), "utf8");
+  } catch (error) {
+    throw new Error(`Expected ${fileName} to exist and be readable: ${error.message}`);
+  }
+}
+
+const html = readRequiredFile("index.html");
+const css = readRequiredFile("styles.css");
 
 test("landing page includes the requested portfolio sections", () => {
   assert.match(html, /Automation Developer Portfolio/);

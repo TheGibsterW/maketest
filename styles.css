@@ -34,7 +34,6 @@ body::before,
 body::after {
   content: "";
   position: fixed;
-  inset: auto;
   width: 18rem;
   height: 18rem;
   border-radius: 50%;
