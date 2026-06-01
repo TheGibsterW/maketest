@@ -1,0 +1,20 @@
+{
+  "name": "maketest",
+  "version": "1.0.0",
+  "description": "testing automations",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheGibsterW/maketest.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/TheGibsterW/maketest/issues"
+  },
+  "homepage": "https://github.com/TheGibsterW/maketest#readme"
+}
