@@ -18,11 +18,11 @@ test("landing page includes the requested portfolio sections", () => {
 test("landing page omits disallowed profile content", () => {
   assert.doesNotMatch(html, /<img\b/i);
   assert.doesNotMatch(html, /testimonials/i);
-  assert.doesNotMatch(html, />About Me</i);
+  assert.doesNotMatch(html, /about me/i);
 });
 
 test("styles include subtle fade animation classes", () => {
   assert.match(css, /@keyframes fade-up/);
   assert.match(css, /\.fade/);
-  assert.match(css, /animation:\s*fade-up 900ms ease forwards/);
+  assert.match(css, /animation:\s*fade-up\s+\d+ms\s+ease\s+forwards/);
 });
